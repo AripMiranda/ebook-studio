@@ -1,0 +1,6 @@
+interface:
+  display_name: "Ebook Studio"
+  short_description: "Cria e-books completos com design temático"
+  brand_color: "#6D5DFB"
+  default_prompt: "Use $ebook-studio para criar um e-book completo, moderno e visualmente alinhado ao tema do meu prompt."
+
